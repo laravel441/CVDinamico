@@ -1,0 +1,59 @@
+{
+    "personal_info": {
+        "name": "Sara Camila González Charry",
+        "title": "Estudiante de Tecnólogo en Administración de Empresas",
+        "photo": "data/profile.png",
+        "email": "camilagonzalezcharr@gmail.com",
+        "phone": "+57 314 2015032",
+        "location": "Bogotá, Colombia",
+        "address": "Transversal 63 # 68B 92 sur",
+        "summary": "Estudiante apasionado de Gestión Empresarial con sólida formación técnica. Poseo alta capacidad de aprendizaje, orientación al detalle y habilidades organizativas. Busco mi primera oportunidad profesional mediante contrato de aprendizaje en HITSS para contribuir a la evolución digital y fortalecer mis competencias en un entorno innovador.",
+        "candidacy_status": "Disponible para firma de contrato de aprendizaje."
+    },
+    "education": [
+        {
+            "institution": "SENA / Institución Técnica",
+            "role": "TECNÓLOGO EN GESTIÓN EMPRESARIAL",
+            "period": "ACTUAL",
+            "status": "EN CURSO"
+        },
+        {
+            "institution": "SENA / Institución Técnica",
+            "role": "TÉCNICO EN ASISTENCIA ADMINISTRATIVA",
+            "period": "2025",
+            "status": "FINALIZADO"
+        },
+        {
+            "institution": "Colegio Arborizadora Baja",
+            "role": "BACHILLER ACADÉMICO",
+            "period": "2025",
+            "status": "GRADUADO"
+        }
+    ],
+    "experience": [],
+    "achievements": [
+        "Culminación exitosa del programa técnico con excelencia académica.",
+        "Desarrollo de proyecto de optimización de procesos administrativos durante la formación.",
+        "Manejo eficiente de herramientas ofimáticas para reportes e indicadores."
+    ],
+    "skills": [
+        "Gestión Administrativa",
+        "Microsoft Excel (Intermedio)",
+        "Soporte Operativo",
+        "Organización de Documentos",
+        "Atención al Detalle",
+        "Trabajo en Equipo"
+    ],
+    "references": [
+        {
+            "name": "Referencia 1",
+            "relationship": "Familiar / Profesional",
+            "phone": "+57 000 000 0000"
+        },
+        {
+            "name": "Referencia 2",
+            "relationship": "Familiar / Profesional",
+            "phone": "+57 000 000 0000"
+        }
+    ]
+}

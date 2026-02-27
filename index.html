@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV — Sara Camila González Charry</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Montserrat:wght@700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div id="loader" class="loader">
+        <div class="spinner"></div>
+    </div>
+
+    <div class="cv-wrapper" id="cv-render" style="display: none;">
+        <!-- SIDEBAR (Dark) -->
+        <aside class="sidebar">
+            <div class="profile-photo">
+                <img id="user-photo" src="" alt="Foto de Perfil">
+            </div>
+
+            <div class="sidebar-header">
+                <h1 id="user-name"></h1>
+                <div class="accent-line"></div>
+                <p id="user-title" class="user-title"></p>
+            </div>
+
+            <nav class="sidebar-section">
+                <h2 class="sidebar-h2"><i class="fa-solid fa-envelope"></i> CONTACTO</h2>
+                <ul class="contact-list">
+                    <li><i class="fa-solid fa-envelope"></i> <span id="user-email"></span></li>
+                    <li><i class="fa-solid fa-phone"></i> <span id="user-phone"></span></li>
+                    <li><i class="fa-solid fa-location-dot"></i> <span id="user-location"></span></li>
+                    <li><i class="fa-solid fa-house"></i> <span id="user-address"></span></li>
+                </ul>
+            </nav>
+
+            <section class="sidebar-section">
+                <h2 class="sidebar-h2"><i class="fa-solid fa-star"></i> HABILIDADES</h2>
+                <div class="skills-tags" id="skills-list"></div>
+            </section>
+
+            <section class="sidebar-section">
+                <h2 class="sidebar-h2"><i class="fa-solid fa-users"></i> REFERENCIAS</h2>
+                <div id="references-list"></div>
+            </section>
+
+            <div class="sena-banner">
+                <h3>APRENDIZ SENA</h3>
+                <p id="candidacy-status"></p>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT (Light) -->
+        <main class="main-content">
+            <section class="main-section">
+                <h2 class="main-h2"><i class="fa-solid fa-bullseye"></i> PERFIL PROFESIONAL</h2>
+                <p id="user-summary" class="summary-text"></p>
+            </section>
+
+            <section class="main-section">
+                <h2 class="main-h2"><i class="fa-solid fa-graduation-cap"></i> FORMACIÓN ACADÉMICA</h2>
+                <div id="education-list" class="timeline"></div>
+            </section>
+
+            <section class="main-section">
+                <h2 class="main-h2"><i class="fa-solid fa-award"></i> LOGROS Y COMPETENCIAS</h2>
+                <div id="achievements-list" class="achievements-grid"></div>
+            </section>
+
+            <footer class="cv-footer">
+                <div class="footer-left">
+                    <span>CANDIDATO 2026</span>
+                    <small>GLOBAL HITSS COLOMBIA</small>
+                </div>
+                <div class="footer-dots">
+                    <span></span><span></span><span></span>
+                </div>
+            </footer>
+        </main>
+    </div>
+
+    <div id="error-message" class="error-card" style="display: none;">
+        <h3>Error al cargar los datos</h3>
+        <p>Asegúrate de que el archivo <code>data/cv_data.json</code> sea válido.</p>
+    </div>
+
+    <!-- Floating Action Button for PDF Export -->
+    <button id="export-pdf" class="fab-btn" title="Exportar a PDF">
+        <i class="fa-solid fa-file-pdf"></i> <span>Exportar PDF</span>
+    </button>
+
+    <script src="js/renderer.js"></script>
+</body>
+
+</html>
